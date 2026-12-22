@@ -49,7 +49,7 @@ services:
     volumes:
       - "./BusConfig.json:/ServiceBus_Emulator/ConfigFiles/Config.json"
     ports:
-      - "5672:5672"
+      - "127.0.0.1:5672:5672"
     environment:
       SQL_SERVER: ffc-pay-batch-processor-sqledge
       MSSQL_SA_PASSWORD: "DummyStrongPa$$w0rd" # Password should be same as what is set for SQL Edge

@@ -5,7 +5,7 @@ services:
       image: ffc-pay-batch-processor-development
       volumes:
         - ./app:/home/node/app
-        - ./package.json:/home/node/package.json
+        - ./package.json:/home/node/package.json:ro
       environment:
         DISABLE_SEQUENCE_VALIDATION: ${DISABLE_SEQUENCE_VALIDATION:-true}
   
