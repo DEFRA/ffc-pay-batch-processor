@@ -38,7 +38,7 @@ services:
       PROCESSING_ACTIVE: ${PROCESSING_ACTIVE:-true}
       
   ffc-pay-batch-processor-postgres:
-    image: postgres:11.4-alpine
+    image: postgres:16.5-alpine
     security_opt:
       - no-new-privileges:true
     environment:
